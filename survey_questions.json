@@ -1,0 +1,54 @@
+[
+  {
+    "text": "연령대를 선택해주세요.",
+    "type": "single_choice",
+    "options": [
+      "10대",
+      "20대",
+      "30대",
+      "40대",
+      "50대",
+      "60대 이상"
+    ],
+    "required": true
+  },
+  {
+    "text": "성별을 선택해주세요.",
+    "type": "single_choice",
+    "options": [
+      "남성",
+      "여성",
+      "기타",
+      "답변 안함"
+    ],
+    "required": true
+  },
+  {
+    "text": "관심 있는 분야를 모두 선택해주세요.",
+    "type": "multiple_choice",
+    "options": [
+      "기술/IT",
+      "디자인",
+      "마케팅",
+      "영업",
+      "경영/전략",
+      "교육",
+      "의료/건강",
+      "문화/예술",
+      "기타"
+    ],
+    "required": true
+  },
+  {
+    "text": "현재 직업을 입력해주세요.",
+    "type": "text_input",
+    "required": true,
+    "multiline": false
+  },
+  {
+    "text": "추가 의견이나 제안사항이 있으시면 자유롭게 작성해주세요.",
+    "type": "text_input",
+    "required": false,
+    "multiline": true
+  }
+]
